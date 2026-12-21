@@ -10,7 +10,7 @@ module tb_adder_subtractor;
         .fa_sum(fa_sum), .fa_carry(fa_carry),
         .hs_diff(hs_diff), .hs_borrow(hs_borrow),
         .fs_diff(fs_diff), .fs_borrow(fs_borrow));
-
+// Behavioral method 
     initial begin
         $monitor("a=%b b=%b cin=%b bin=%b | HA s=%b c=%b | FA s=%b c=%b | HS d=%b bor=%b | FS d=%b bor=%b",
                  a, b, cin, bin, ha_sum, ha_carry, fa_sum, fa_carry,
