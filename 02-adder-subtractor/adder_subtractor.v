@@ -3,8 +3,8 @@
 module adder_subtractor(
     input  a,
     input  b,
-    input  cin,     // carry-in for full adder
-    input  bin,     // borrow-in for full subtractor
+    input  cin,   
+    input  bin,    
     output ha_sum,  output ha_carry,
     output fa_sum,  output fa_carry,
     output hs_diff, output hs_borrow,
